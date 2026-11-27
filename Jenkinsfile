@@ -5,7 +5,7 @@ pipeline {
 
         stage('Welcome') {
             steps {
-                echo 'My Jenkins pipeline now detects GitHub changes!'
+                echo 'My Jenkins now detects GitHub changes!'
             }
         }
 
